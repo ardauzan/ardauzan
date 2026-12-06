@@ -4,14 +4,22 @@
 
 ## Current Work
 
-1. **Principal Investigator & Desk Lead** at [CMZN Consulting](https://github.com/CMZN-Consulting).
+1. **Principal Investigator & Founder** at [CMZN Consulting](https://github.com/CMZN-Consulting).
 2. **Independent Researcher** working on formal declaration languages, non-RL alignment, metalogic, and market microstructure.
+
+**Current experiment**  
+Can a model identify the answer that follows a formal requirement, then fail to follow it in its own response? I’m testing that question across five matched base/post-trained pairs using Typify. The registered design specifies what would count as evidence for a wider gap, what would bound its size, and when the result would remain inconclusive. [Preregistration and methods](https://doi.org/10.17605/OSF.IO/WH5R9)
+
+**Longer-term research**  
+Raising investigates whether fixed model weights, a persistent record with provenance and a genuine option to decline can support reliable collaboration over time. One question motivating the work is whether reward-associated cues can acquire lasting influence over behavior. [Position paper](https://github.com/CMZN-Consulting/raising/blob/main/docs/paper/WhitePaper.md) · [Manifesto](https://github.com/CMZN-Consulting/manifesto)
 
 ## Shipped & Active
 
-- **[Typify](https://typify.science)** ([source](https://github.com/CMZN-Consulting/typify), [native releases](https://github.com/CMZN-Consulting/typify/releases/latest)) — A self-describing formal intent language. Three metalogic laws (including generalized `OntologyVocabularyLaw`) machine-checked in Lean 4.36 with `0 sorry`. Typify includes an MCP server and GBNF export. The v1.0.0 release built each of four platforms twice and verified the archives. [Build and attestation results](https://github.com/CMZN-Consulting/typify/actions/runs/45495926364)
-- **[tmux-workplace (`v0.1.0`)](https://github.com/CMZN-Consulting/tmux-workplace)** — Declarative multi-agent workplace compiler that reads site plans written in Typify. It uses bubblewrap for filesystem isolation, per-seat SSH agents, tmux servers for floors, and mail between seats.
-- **[Raising](https://github.com/CMZN-Consulting/raising)** — Long-horizon research program investigating zero-RL, memory-persistent intelligence architectures and preregistered tests of evaluation–generation dissociation in post-trained LLMs.
+- **[Typify](https://typify.science)** ([source](https://github.com/CMZN-Consulting/typify), [releases](https://github.com/CMZN-Consulting/typify/releases)) — Self-describing formal declaration language with GBNF export, canonical formatting, and an MCP server. Three metalogic laws (including `v1.0.1` `OntologyVocabularyLaw`) are machine-checked in Lean 4.36 with `0 sorry` for the facts-only declaration fragment. The `v1.0.0` native releases built each of four platforms twice and verified the archives. [Build and attestation results](https://github.com/CMZN-Consulting/typify/actions/runs/45495926364)
+- **[Tmux Workplace](https://tmux-workplace.com)** ([compiler](https://github.com/CMZN-Consulting/tmux-workplace), [foundation starter](https://github.com/CMZN-Consulting/tmux-workplace-foundation)) — Declarative multi-agent workplace compiler that reads site plans written in Typify. Uses bubblewrap for filesystem isolation, per-seat SSH agents, tmux servers for floors, and carrier-delivered mail between seats.
+- **[Raising](https://github.com/CMZN-Consulting/raising)** — Zero-RL, fixed-weight research repository pairing the closed position paper with a Lean 4 root proof (`0 sorry`), Haskell replay demonstration, and the preregistered [WH5R9](https://doi.org/10.17605/OSF.IO/WH5R9) evaluation–generation dissociation study.
+- **[Formatter](https://github.com/CMZN-Consulting/formatter)** — Single-style repository formatter and checker unifying Prettier, Ruff, `sh-syntax`, Typify, and `zig fmt` across Markdown, JSON, YAML, TypeScript, Python, shell, `.typify`, and Zig without per-repo config drift.
+- **[black76-zig](https://github.com/CMZN-Consulting/black76-zig)** — Self-contained Black-76 option pricer in Zig with AVX-512 8-wide batch pricing, ordered boundary guards, and 3,516 bit-exact golden vectors pinning every output bit.
 
 ## Principles
 
