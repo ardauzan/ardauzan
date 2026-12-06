@@ -24,3 +24,7 @@ Reinforcement causes incentive salience.
 ### Contact
 
 `arda.uzan@protonmail.com` · [typify.science](https://typify.science)
+
+## License
+
+My original profile writing is available under CC BY 4.0 and my repository automation under MIT. [License and attribution](LICENSE.md)

@@ -1,0 +1,2 @@
+# Preserve the final blank line in the published Creative Commons legal code.
+LICENSES/CC-BY-4.0.txt whitespace=-blank-at-eof
