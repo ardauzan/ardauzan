@@ -9,8 +9,8 @@
 
 ## Shipped & Active
 
-- **[Typify (`v1.0.1`)](https://typify.science)** ([repo](https://github.com/CMZN-Consulting/typify)) — A self-describing formal intent language. Three metalogic laws (including generalized `OntologyVocabularyLaw`) machine-checked in Lean 4.36 with `0 sorry`, 8/8 reproducible builds, SLSA attestations, native binaries, MCP server, and GBNF export.
-- **[tmux-workplace (`v0.1.0`)](https://github.com/CMZN-Consulting/tmux-workplace)** — Declarative multi-agent workplace compiler built in Typify on pure Linux primitives (`systemd` mount isolation, ephemeral per-seat OpenSSH key-to-pane identity, nested `tmux` servers, cross-vendor mail carriers).
+- **[Typify](https://typify.science)** ([source](https://github.com/CMZN-Consulting/typify), [native releases](https://github.com/CMZN-Consulting/typify/releases/latest)) — A self-describing formal intent language. Three metalogic laws (including generalized `OntologyVocabularyLaw`) machine-checked in Lean 4.36 with `0 sorry`. Typify includes an MCP server and GBNF export. The v1.0.0 release built each of four platforms twice and verified the archives. [Build and attestation results](https://github.com/CMZN-Consulting/typify/actions/runs/45495926364)
+- **[tmux-workplace (`v0.1.0`)](https://github.com/CMZN-Consulting/tmux-workplace)** — Declarative multi-agent workplace compiler that reads site plans written in Typify. It uses bubblewrap for filesystem isolation, per-seat SSH agents, tmux servers for floors, and mail between seats.
 - **[Raising](https://github.com/CMZN-Consulting/raising)** — Long-horizon research program investigating zero-RL, memory-persistent intelligence architectures and preregistered tests of evaluation–generation dissociation in post-trained LLMs.
 
 ## Principles
