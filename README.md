@@ -29,7 +29,7 @@ Reinforcement causes incentive salience.
 
 `0 sorry` or it didn't happen.
 
-### Contact
+## Contact
 
 `arda.uzan@protonmail.com` · [typify.science](https://typify.science)
 
